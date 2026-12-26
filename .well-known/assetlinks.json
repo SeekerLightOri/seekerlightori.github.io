@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.somaflo.next",
+      "sha256_cert_fingerprints": [
+        "25:C6:B7:F5:B9:6F:A1:78:70:45:47:90:1E:D6:74:19:E5:46:28:96:4B:F2:84:B4:2D:E6:70:6A:7F:72:B3:65"
+      ]
+    }
+  }
+]
